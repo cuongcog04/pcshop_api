@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+firebase-admin
+numpy
+pandas
+torch
+sentence-transformers
+scipy
+apscheduler
